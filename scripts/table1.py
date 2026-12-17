@@ -78,7 +78,7 @@ for x in rows:
 print(f"free h-BN: a_BN = {A0:.4f} A; Re: a = {A_RE:.4f} A")
 print(f"{'cell':12s} {'m':>3s} {'period':>7s} {'strain':>7s} {'f':>6s} {'E_strain':>9s} {'E_int':>8s} {'c':>6s} {'E_rel':>7s} {'gamma':>7s}")
 for x in rows:
-    print(f"{x['cell']:12s} {x['m']:3d} {x['period_nm']:7.3f} {x['strain_pct']:+6.2f}% {x['f']:6.3f} {x['E_strain']:9.1f} "
+    print(f"{x['cell']:12s} {x['m']:3d} {x['period_nm']:7.3f} {x['strain_pct']:+6.2f}% {x['f']:6.4f} {x['E_strain']:9.1f} "
           f"{x['E_int']:8.1f} {x['c']:+6.2f} {x['E_rel']:+7.1f} {x['gamma_int']:7.1f}")
 with open(TOP / "data/table1.csv", "w", newline="") as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
