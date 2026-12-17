@@ -4,7 +4,7 @@ Data and scripts supporting the article
 
 > M. Dene, I. Carrillo-Berdugo, B. Sarpi, R. A. Bennett and R. Grau-Crespo,
 > *Strain vs chemisorption: interplay of factors determining the moiré periodicity of h-BN/Re(0001)*,
-> submitted to *Nanoscale* (2026).
+> *ChemRxiv* (2026), DOI to be added; submitted to *Nanoscale*.
 
 The repository holds the total energies and input parameters of all density functional theory (DFT) calculations
 in the article, the relaxed structures, and a script that computes the interface energies of Table 1 from them.
