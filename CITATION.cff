@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the article and this archive."
+title: "DFT data for the moiré periodicity of h-BN/Re(0001)"
+type: dataset
+authors:
+  - family-names: Dene
+    given-names: Merve
+  - family-names: Carrillo-Berdugo
+    given-names: Ivan
+  - family-names: Sarpi
+    given-names: Brice
+  - family-names: Bennett
+    given-names: Roger A.
+  - family-names: Grau-Crespo
+    given-names: Ricardo
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/rgraucrespo/hBN-Re-moire-period"
+keywords: [hexagonal boron nitride, rhenium, moiré, DFT, interface]
+preferred-citation:
+  type: article
+  title: "Strain vs chemisorption: interplay of factors determining the moiré periodicity of h-BN/Re(0001)"
+  authors:
+    - family-names: Dene
+      given-names: Merve
+    - family-names: Carrillo-Berdugo
+      given-names: Ivan
+    - family-names: Sarpi
+      given-names: Brice
+    - family-names: Bennett
+      given-names: Roger A.
+    - family-names: Grau-Crespo
+      given-names: Ricardo
+  journal: "Nanoscale"
+  year: 2026
+  notes: "Submitted"
