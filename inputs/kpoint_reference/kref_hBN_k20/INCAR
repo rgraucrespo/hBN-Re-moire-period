@@ -1,0 +1,28 @@
+SYSTEM = h-BN 1x1 a=2.510, Gamma 20x20 (k-matched E_int references)
+# Physics tags identical to the consistent protocol (dft_sp_v3): please don't change them.
+ISPIN  = 1
+ISMEAR = 1
+SIGMA  = 0.2
+PREC   = Accurate
+ENCUT  = 400
+EDIFF  = 1E-6
+NELMIN = 5
+NELM   = 200
+LREAL  = Auto
+LASPH  = .TRUE.
+LMAXMIX = 4
+IVDW   = 12             # D3(BJ)
+ALGO   = Normal
+
+
+# relaxation
+NSW    = 0
+IBRION = -1
+ISIF   = 0
+EDIFFG = -0.01
+
+LWAVE  = .FALSE.
+LCHARG = .FALSE.
+
+KPAR = 20
+NCORE = 1

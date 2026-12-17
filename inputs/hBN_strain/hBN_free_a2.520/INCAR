@@ -1,0 +1,27 @@
+SYSTEM = hBN_mono_a2.520  (paper_flatRe final relaxation; MACE-pre-relaxed start)
+# Physics tags identical to the consistent protocol (dft_sp_v3): please don't change them.
+ISPIN  = 1
+ISMEAR = 1
+SIGMA  = 0.2
+PREC   = Accurate
+ENCUT  = 400
+EDIFF  = 1E-6
+NELMIN = 5
+NELM   = 200
+LREAL  = Auto
+LASPH  = .TRUE.
+LMAXMIX = 4
+IVDW   = 12             # D3(BJ)
+ALGO   = Normal
+
+
+# relaxation
+NSW    = 0
+IBRION = -1
+ISIF   = 0
+EDIFFG = -0.01
+
+LWAVE  = .FALSE.
+LCHARG = .FALSE.
+
+# Parallelisation (free to change): suggested for Young (40 cores/node): 1 node(s) = 40 cores, KPAR = 20, NCORE = 2 (expected NKPTS 19)

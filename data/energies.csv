@@ -1,0 +1,90 @@
+id,group,F_eV,E0_eV,n_B,n_N,n_Re,kmesh,kmesh_type,state
+moire_alpha_10,moire,-5813.46564564,-5813.56582054,100,100,324,2x2x1,G,relaxed
+moire_alpha_11,moire,-7133.68938187,-7133.91740717,121,121,400,2x2x1,G,relaxed
+moire_alpha_12,moire,-8588.93550925,-8589.25727934,144,144,484,2x2x1,G,relaxed
+moire_alpha_13,moire,-10178.30731581,-10178.75315711,169,169,576,2x2x1,G,relaxed
+moire_beta_11,moire,-7129.03491145,-7129.21761192,121,121,400,2x2x1,G,relaxed
+moire_beta_12,moire,-8583.23792420,-8583.48569238,144,144,484,2x2x1,G,relaxed
+1x1_Ntop_Bhcp,1x1_registry,-67.42282051,-67.42511325,1,1,4,20x20x1,G,relaxed
+1x1_Ntop_Bfcc,1x1_registry,-67.34223051,-67.34406817,1,1,4,20x20x1,G,relaxed
+1x1_Nfcc_Bhcp,1x1_registry,-66.39291993,-66.39713054,1,1,4,20x20x1,G,relaxed
+1x1_Nfcc_Btop,1x1_registry,-66.37988376,-66.38397597,1,1,4,20x20x1,G,relaxed
+1x1_Nhcp_Bfcc,1x1_registry,-66.38476800,-66.38877300,1,1,4,20x20x1,G,relaxed
+1x1_Nhcp_Btop,1x1_registry,-66.37905712,-66.38301724,1,1,4,20x20x1,G,relaxed
+Re4_1x1_relaxed,reference,-49.40279771,-49.40625452,0,0,4,20x20x1,G,relaxed
+hBN_free_a2.490,hBN_strain,-17.74170686,-17.74178830,1,1,0,12x12x1,G,single point
+hBN_free_a2.495,hBN_strain,-17.74502328,-17.74510663,1,1,0,12x12x1,G,single point
+hBN_free_a2.500,hBN_strain,-17.74753431,-17.74761927,1,1,0,12x12x1,G,single point
+hBN_free_a2.505,hBN_strain,-17.74922547,-17.74931161,1,1,0,12x12x1,G,single point
+hBN_free_a2.510,hBN_strain,-17.75006284,-17.75015069,1,1,0,12x12x1,G,single point
+hBN_free_a2.515,hBN_strain,-17.74917884,-17.74926836,1,1,0,12x12x1,G,single point
+hBN_free_a2.520,hBN_strain,-17.74811415,-17.74820621,1,1,0,12x12x1,G,single point
+hBN_free_a2.525,hBN_strain,-17.74628395,-17.74637778,1,1,0,12x12x1,G,single point
+hBN_free_a2.530,hBN_strain,-17.74339880,-17.74349472,1,1,0,12x12x1,G,single point
+kref_Re4_k18,kpoint_reference,-49.40168825,-49.40467255,0,0,4,18x18x1,G,relaxed
+kref_Re4_k20,kpoint_reference,-49.40279631,-49.40625064,0,0,4,20x20x1,G,relaxed
+kref_Re4_k22,kpoint_reference,-49.40587780,-49.40875271,0,0,4,22x22x1,G,relaxed
+kref_Re4_k24,kpoint_reference,-49.40327995,-49.40600690,0,0,4,24x24x1,G,relaxed
+kref_Re4_k26,kpoint_reference,-49.40315205,-49.40644745,0,0,4,26x26x1,G,relaxed
+kref_Re4_k27,kpoint_reference,-49.40370666,-49.40613099,0,0,4,27x27x1,G,relaxed
+kref_Re4_k36,kpoint_reference,-49.40415703,-49.40725894,0,0,4,36x36x1,G,relaxed
+kref_Re4_k40,kpoint_reference,-49.40406145,-49.40721865,0,0,4,40x40x1,G,relaxed
+kref_Re4_k9,kpoint_reference,-49.38659108,-49.39077955,0,0,4,9x9x1,G,relaxed
+kref_ads_Nfcc_Bhcp_k18,kpoint_reference,-66.39102362,-66.39386182,1,1,4,18x18x1,G,single point
+kref_ads_Nfcc_Bhcp_k20,kpoint_reference,-66.39287276,-66.39707224,1,1,4,20x20x1,G,single point
+kref_ads_Nfcc_Bhcp_k22,kpoint_reference,-66.39573278,-66.39875254,1,1,4,22x22x1,G,single point
+kref_ads_Nfcc_Bhcp_k24,kpoint_reference,-66.39309150,-66.39561412,1,1,4,24x24x1,G,single point
+kref_ads_Nfcc_Bhcp_k26,kpoint_reference,-66.39257528,-66.39558727,1,1,4,26x26x1,G,single point
+kref_ads_Nfcc_Bhcp_k27,kpoint_reference,-66.39373812,-66.39634265,1,1,4,27x27x1,G,single point
+kref_ads_Nfcc_Bhcp_k36,kpoint_reference,-66.39398857,-66.39721676,1,1,4,36x36x1,G,single point
+kref_ads_Nfcc_Bhcp_k40,kpoint_reference,-66.39377365,-66.39695747,1,1,4,40x40x1,G,single point
+kref_ads_Nfcc_Bhcp_k9,kpoint_reference,-66.37706022,-66.38064353,1,1,4,9x9x1,G,single point
+kref_ads_Ntop_Bhcp_k18,kpoint_reference,-67.42563373,-67.42809217,1,1,4,18x18x1,G,single point
+kref_ads_Ntop_Bhcp_k20,kpoint_reference,-67.42281401,-67.42508548,1,1,4,20x20x1,G,single point
+kref_ads_Ntop_Bhcp_k22,kpoint_reference,-67.42520797,-67.42767929,1,1,4,22x22x1,G,single point
+kref_ads_Ntop_Bhcp_k24,kpoint_reference,-67.42803455,-67.43224970,1,1,4,24x24x1,G,single point
+kref_ads_Ntop_Bhcp_k26,kpoint_reference,-67.42475189,-67.42731739,1,1,4,26x26x1,G,single point
+kref_ads_Ntop_Bhcp_k27,kpoint_reference,-67.42687419,-67.43032914,1,1,4,27x27x1,G,single point
+kref_ads_Ntop_Bhcp_k36,kpoint_reference,-67.42593769,-67.42911755,1,1,4,36x36x1,G,single point
+kref_ads_Ntop_Bhcp_k40,kpoint_reference,-67.42564527,-67.42854352,1,1,4,40x40x1,G,single point
+kref_ads_Ntop_Bhcp_k9,kpoint_reference,-67.42127458,-67.42225334,1,1,4,9x9x1,G,single point
+kref_hBN_k10,kpoint_reference,-17.74947517,-17.74983258,1,1,0,10x10x1,G,single point
+kref_hBN_k12,kpoint_reference,-17.75006284,-17.75015069,1,1,0,12x12x1,G,single point
+kref_hBN_k20,kpoint_reference,-17.74977459,-17.75002131,1,1,0,20x20x1,G,single point
+kref_hBN_k22,kpoint_reference,-17.74958789,-17.74980788,1,1,0,22x22x1,G,single point
+kref_hBN_k24,kpoint_reference,-17.74967081,-17.74988739,1,1,0,24x24x1,G,single point
+kref_hBN_k26,kpoint_reference,-17.74986324,-17.75008871,1,1,0,26x26x1,G,single point
+kref_hBN_k28,kpoint_reference,-17.74971653,-17.74994628,1,1,0,28x28x1,G,single point
+kref_hBN_k30,kpoint_reference,-17.74959031,-17.74981998,1,1,0,30x30x1,G,single point
+kref_hBN_k40,kpoint_reference,-17.74979659,-17.75002436,1,1,0,40x40x1,G,single point
+kref_Nfcc_Bhcp_k40,kpoint_reference,-66.39377365,-66.39695747,1,1,4,40x40x1,G,single point
+kref_Nfcc_Bhcp_k60,kpoint_reference,-66.39373533,-66.39685598,1,1,4,60x60x1,G,single point
+kref_Ntop_Bhcp_k40,kpoint_reference,-67.42564527,-67.42854352,1,1,4,40x40x1,G,single point
+kref_Ntop_Bhcp_k60,kpoint_reference,-67.42578204,-67.42884538,1,1,4,60x60x1,G,single point
+kref_Re4_k40,kpoint_reference,-49.40406072,-49.40721407,0,0,4,40x40x1,G,single point
+kref_Re4_k60,kpoint_reference,-49.40398725,-49.40705514,0,0,4,60x60x1,G,single point
+ktest_10x10_k1,kpoint_test,-5812.85228830,-5812.89369228,100,100,324,1x1x1,G,single point
+imposed_a2.511_chem,imposed_lattice,-64.75818576,-64.75542730,1,1,4,20x20x1,G,relaxed
+imposed_a2.511_phys,imposed_lattice,-64.83965507,-64.83807893,1,1,4,20x20x1,G,relaxed
+imposed_a2.511_re,imposed_lattice,-46.89020222,-46.88837323,0,0,4,20x20x1,G,relaxed
+imposed_a2.511_bn,imposed_lattice,-17.74877148,-17.74902223,1,1,0,20x20x1,G,single point
+imposed_a2.560_chem,imposed_lattice,-66.05768627,-66.05689503,1,1,4,20x20x1,G,relaxed
+imposed_a2.560_phys,imposed_lattice,-65.92784099,-65.92672832,1,1,4,20x20x1,G,relaxed
+imposed_a2.560_re,imposed_lattice,-48.00851522,-48.00780427,0,0,4,20x20x1,G,relaxed
+imposed_a2.560_bn,imposed_lattice,-17.70525420,-17.70552826,1,1,0,20x20x1,G,single point
+imposed_a2.610_chem,imposed_lattice,-66.94392346,-66.94352311,1,1,4,20x20x1,G,relaxed
+imposed_a2.610_phys,imposed_lattice,-66.94398335,-66.94360479,1,1,4,20x20x1,G,relaxed
+imposed_a2.610_re,imposed_lattice,-48.79372488,-48.79144928,0,0,4,20x20x1,G,relaxed
+imposed_a2.610_bn,imposed_lattice,-17.57902230,-17.57931651,1,1,0,20x20x1,G,single point
+imposed_a2.660_chem,imposed_lattice,-67.42995477,-67.43041119,1,1,4,20x20x1,G,relaxed
+imposed_a2.660_phys,imposed_lattice,-67.42995717,-67.43043007,1,1,4,20x20x1,G,relaxed
+imposed_a2.660_re,imposed_lattice,-49.25861066,-49.25711176,0,0,4,20x20x1,G,relaxed
+imposed_a2.660_bn,imposed_lattice,-17.38219353,-17.38250872,1,1,0,20x20x1,G,single point
+imposed_a2.710_chem,imposed_lattice,-67.57380618,-67.57652380,1,1,4,20x20x1,G,relaxed
+imposed_a2.710_phys,imposed_lattice,-67.57381071,-67.57653341,1,1,4,20x20x1,G,relaxed
+imposed_a2.710_re,imposed_lattice,-49.44494763,-49.44583926,0,0,4,20x20x1,G,relaxed
+imposed_a2.710_bn,imposed_lattice,-17.12554218,-17.12587537,1,1,0,20x20x1,G,single point
+imposed_a2.760_chem,imposed_lattice,-67.42225503,-67.42453443,1,1,4,20x20x1,G,relaxed
+imposed_a2.760_phys,imposed_lattice,-67.42225947,-67.42452303,1,1,4,20x20x1,G,relaxed
+imposed_a2.760_re,imposed_lattice,-49.40251207,-49.40598035,0,0,4,20x20x1,G,relaxed
+imposed_a2.760_bn,imposed_lattice,-16.81839899,-16.81875106,1,1,0,20x20x1,G,single point

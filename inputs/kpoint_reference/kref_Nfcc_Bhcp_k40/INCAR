@@ -1,0 +1,33 @@
+SYSTEM = Nfcc_Bhcp 1x1 single point, Gamma 40x40, MP1 sigma 0.2 (sigma scan: is F or E0 at 0.2 closer to sigma->0?)
+# Physics tags identical to the consistent protocol (dft_sp_v3): please don't change them.
+ISPIN  = 1
+ISMEAR = 1
+SIGMA  = 0.2
+PREC   = Accurate
+ENCUT  = 400
+EDIFF  = 1E-6
+NELMIN = 5
+NELM   = 200
+LREAL  = Auto
+LASPH  = .TRUE.
+LMAXMIX = 4
+IVDW   = 12             # D3(BJ)
+ALGO   = Normal
+
+# dipole correction along c, dipole sheet in the middle of the vacuum
+IDIPOL = 3
+LDIPOL = .TRUE.
+DIPOL  = 0.5 0.5 0.2507
+
+
+# relaxation
+NSW    = 0
+IBRION = -1
+ISIF   = 0
+EDIFFG = -0.01
+
+LWAVE  = .FALSE.
+LCHARG = .FALSE.
+
+KPAR = 40
+NCORE = 1

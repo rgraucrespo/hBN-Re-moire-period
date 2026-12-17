@@ -1,0 +1,37 @@
+SYSTEM = t2 bare Re4 1x1 at a = 2.76
+# Physics tags identical to the consistent protocol (dft_sp_v3): please don't change them.
+ISPIN  = 1
+ISMEAR = 1
+SIGMA  = 0.2
+PREC   = Accurate
+ENCUT  = 400
+EDIFF  = 1E-6
+NELMIN = 5
+NELM   = 200
+LREAL  = Auto
+LASPH  = .TRUE.
+LMAXMIX = 4
+IVDW   = 12             # D3(BJ)
+ALGO   = Normal
+
+# dipole correction along c, dipole sheet in the middle of the vacuum
+IDIPOL = 3
+LDIPOL = .TRUE.
+DIPOL  = 0.5 0.5 0.1776
+
+
+# relaxation
+NSW = 100
+IBRION = 2
+ISIF = 0
+EDIFFG = -0.01
+
+LWAVE = .FALSE.
+LCHARG = .TRUE.
+
+# Parallelisation (free to change): suggested for Young (40 cores/node): 1 node(s) = 40 cores, KPAR = 40, NCORE = 1 (expected NKPTS 44)
+LAECHG = .TRUE.
+
+# Young, 1 node
+KPAR = 40
+NCORE = 1

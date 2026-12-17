@@ -1,0 +1,34 @@
+SYSTEM = moire_10x10_swap  (10x10 h-BN / 9x9 Re(0001), alpha; MACE-v9-relaxed start; period test)
+# Physics tags identical to the consistent protocol (dft_sp_v3): please don't change them.
+ISPIN  = 1
+ISMEAR = 1
+SIGMA  = 0.2
+PREC   = Accurate
+ENCUT  = 400
+EDIFF  = 1E-5             # 1E-5 for the large cells (convergence threshold only)
+NELMIN = 5
+NELM   = 200
+LREAL  = Auto
+LASPH  = .TRUE.
+LMAXMIX = 4
+IVDW   = 12             # D3(BJ)
+ALGO   = Fast           # numerical only (12x12 used Normal; same converged result)
+AMIN   = 0.01           # numerical only: damps long-wavelength charge sloshing in the large cell
+
+# dipole correction along c, dipole sheet in the middle of the vacuum
+IDIPOL = 3
+LDIPOL = .TRUE.
+DIPOL  = 0.5 0.5 0.2359
+
+
+# relaxation
+NSW    = 100
+IBRION = 2
+ISIF   = 0
+EDIFFG = -0.05
+
+LWAVE  = .TRUE.              # keep WAVECAR: restart from it after each resubmission
+LCHARG = .FALSE.
+
+KPAR   = 4
+NCORE  = 10
