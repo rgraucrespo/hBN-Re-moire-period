@@ -8,6 +8,7 @@ VASP POSCAR format (PBE-D3, settings in the paper). The free h-BN monolayer is f
 | moire_alpha_11x11_on_10x10.vasp | 11x11 h-BN / 10x10 Re(0001), alpha registry in the chemisorbed region | Table 1, Figs. 7-12, ESI Figs. S2, S4 |
 | moire_alpha_12x12_on_11x11.vasp | 12x12 h-BN / 11x11 Re(0001), alpha registry in the chemisorbed region | Table 1, Figs. 7-12, ESI Figs. S2, S4 |
 | moire_alpha_13x13_on_12x12.vasp | 13x13 h-BN / 12x12 Re(0001), alpha registry in the chemisorbed region | Table 1, Figs. 7-12, ESI Figs. S2, S4 |
+| moire_alpha_14x14_on_13x13.vasp | 14x14 h-BN / 13x13 Re(0001), alpha registry in the chemisorbed region | Table 1, Figs. 7-12, ESI Figs. S2, S4 |
 | moire_beta_11x11_on_10x10.vasp | 11x11 h-BN / 10x10 Re(0001), beta registry in the chemisorbed region | Section 3.2, Fig. 7 |
 | moire_beta_12x12_on_11x11.vasp | 12x12 h-BN / 11x11 Re(0001), beta registry in the chemisorbed region | Section 3.2, Fig. 7 |
 | commensurate_1x1_Ntop_Bhcp.vasp | 1x1 h-BN / 1x1 Re(0001), registry alpha (N top, B hcp) | Section 3.2, Fig. 6, Table 1 (alpha) |
